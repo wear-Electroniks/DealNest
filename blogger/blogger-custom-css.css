@@ -1,0 +1,7 @@
+/* DealNest CSS starter. Test against your selected Blogger theme before publishing. */
+:root{--dn-navy:#101827;--dn-gold:#e9a83a;--dn-paper:#f5f6f8;--dn-ink:#172033;--dn-muted:#687386}
+body{font-family:Inter,Arial,sans-serif!important;color:var(--dn-ink)}
+.header-outer,.header-inner,.tabs-outer,.tabs-inner{background:var(--dn-navy)!important}
+body,.content-outer,.main-inner{background:#fff!important}
+a{color:#946319}.post-title,.post-title a{color:var(--dn-navy)!important;font-weight:800}.post-body{font-size:16px;line-height:1.8}.post-outer,.widget{border-radius:14px}.sidebar .widget,.post-outer{border:1px solid #e3e7ed;padding:18px;margin-bottom:18px}button,.blog-pager a,.home-link{background:var(--dn-gold)!important;color:var(--dn-navy)!important;border-radius:8px}
+/* Add theme-specific selectors only after inspecting the active Blogger theme. */
